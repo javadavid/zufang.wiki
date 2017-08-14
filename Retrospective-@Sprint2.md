@@ -11,3 +11,4 @@ What could we do differently to improve @ sprint2?
 2. New features include in the following sprints.
 3. Time management & reseach.
 4. Stand up 3-4times per week.
+5. Meetup each other.
